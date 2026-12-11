@@ -1,0 +1,57 @@
+{
+ "instruments": 618,
+ "indexEntries": 667,
+ "listedNotParsed": 49,
+ "notInCache": [
+  "counther",
+  "provacad"
+ ],
+ "alternateLanguagePagesSkipped": [
+  " fr",
+  " bilingual",
+  " en-fr"
+ ],
+ "sections": 21765,
+ "subdivisions": 100448,
+ "definedTerms": 6728,
+ "internalRefs": 11544,
+ "externalRefs": 5389,
+ "defRefs": 52,
+ "federalActsNamedNotChecked": 584,
+ "internalFaults": 52,
+ "internalFaultsTargetRepealed": 46,
+ "internalFaultsTargetAbsent": 6,
+ "statutesWithInternalFaults": 21,
+ "internalFaultsByForm": {
+  "absent/single/operative": 6,
+  "repealed/list/commencement": 1,
+  "repealed/list/operative": 13,
+  "repealed/range/commencement": 1,
+  "repealed/range/operative": 12,
+  "repealed/single/commencement": 8,
+  "repealed/single/operative": 11
+ },
+ "externalFaults": 685,
+ "externalFaultsDistinctNames": 292,
+ "externalFaultsByKind": {
+  "amending-act": 3,
+  "federal-name": 73,
+  "near-title": 22,
+  "other": 432,
+  "repeal-provision": 155
+ },
+ "defRefFaults": 3,
+ "duplicateSectionLabels": 0,
+ "sectionNumbersSkippedWithoutANote": {
+  "sales tax": [
+   6,
+   7,
+   8
+  ]
+ },
+ "instrumentsWithNoSections": [
+  "1928, c. 1"
+ ],
+ "shards": 16,
+ "theorems": 1854
+}

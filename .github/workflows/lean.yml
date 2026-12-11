@@ -1,0 +1,45 @@
+# CI for lean-nova-scotia-law.
+#
+# What a green run proves:
+#   - the Python tests pass (parser, reference extraction, fault lists);
+#   - the hand-written library (NsLaw) builds under the pinned toolchain;
+#   - no sorry or native_decide appears in NsLaw/ or Gen/;
+#   - every generated shard in Gen/ kernel-checks, one at a time.
+#
+# What a green run does NOT prove: that the extraction is right. The
+# theorems are exact for the extracted data; extraction precision is
+# measured separately (results/precision.json). The source cache in
+# src-data/ is not in this repo, so CI cannot regenerate the shards.
+
+name: lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python tests
+        run: |
+          python3 -m pip install --quiet pytest
+          python3 -m pytest -q tests
+      - name: Build the hand-written library
+        uses: leanprover/lean-action@v1
+        with:
+          build-args: "NsLaw"
+      - name: No sorry or native_decide
+        run: |
+          if grep -rnE 'sorry|native_decide' NsLaw/ Gen/; then
+            echo "sorry/native_decide found" >&2
+            exit 1
+          fi
+      - name: Kernel-check every shard
+        run: |
+          for f in Gen/*.lean; do
+            echo "checking $f"
+            lake env lean "$f"
+          done

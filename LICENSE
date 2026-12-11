@@ -1,0 +1,78 @@
+MIT License
+
+Copyright (c) 2026 Graham Mann
+Portions (NsLaw/Basic.lean, adapted from lean-saskatchewan-law)
+Copyright (c) 2026 Richardson Dackam
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Nova Scotia statutes: licence record
+
+The MIT licence above covers the code in this repository (tools/, tests/
+and NsLaw/Basic.lean). The Nova Scotia statutes that the generated data
+(NsLaw/Index.lean, Gen/, results/) is derived from are not covered by it.
+
+Source: the consolidated public statutes published by the Office of the
+Legislative Counsel on the Nova Scotia Legislature website,
+https://nslegislature.ca/legislative-business/bills-statutes/consolidated-public-statutes
+
+The Legislature's copyright page (https://nslegislature.ca/legal/copyright,
+read Dec 11, 2026) says, in summary:
+
+- copyright in material on the site rests with the Crown in right of the
+  Province of Nova Scotia, and the Province claims the exclusive right to
+  publish the text of the statutes;
+- users may download, display, print and reproduce material on the site
+  for non-commercial use only;
+- publication for commercial purposes or financial gain needs the
+  approval of the Speaker or, for the statutes, the Chief Legislative
+  Counsel.
+
+Each statute page also carries a note that the electronic version is
+provided for convenience and personal use and may not be copied for
+resale.
+
+How this project stays inside those terms:
+
+- It is a public, non-commercial research artifact. It reads the
+  published statutes, records their structure and their cross-references
+  as data, checks that data, and publishes the analysis for study.
+- It does not publish the text of any statute. The generated data holds
+  titles, citations, section and subdivision labels, the names of
+  defined terms, and reference pairs. The fetched pages stay in a local
+  cache (src-data/) that is never committed.
+- It is not an official version of any law and does not present itself
+  as one. The official sources are named above.
+- Crown copyright in the statutes is acknowledged: © Crown in right of
+  the Province of Nova Scotia.
+- Nothing here may be used to resell the statutes.
+
+Written consent from the Chief Legislative Counsel was NOT sought, and
+this record does not claim that Nova Scotia granted a licence beyond the
+standing permission summarised above. This is the maintainer's reading
+of the terms, not legal advice.
+
+Regulations are not included. The Registrar of Regulations publishes
+its consolidations on narrower terms (personal use), and this
+repository holds nothing derived from them.
+
+The maintainer will respond promptly to any objection from the Province
+of Nova Scotia, including removing material if required.

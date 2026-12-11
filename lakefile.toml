@@ -1,0 +1,6 @@
+name = "lean-nova-scotia-law"
+version = "0.1.0"
+defaultTargets = ["NsLaw"]
+
+[[lean_lib]]
+name = "NsLaw"

@@ -1,0 +1,26 @@
+{
+ "seed": 20261211,
+ "judgedBy": "an AI agent reading each sampled paragraph in the cached source; not a lawyer",
+ "classes": {
+  "defRefs": {
+   "sampled": 40,
+   "right": 39,
+   "precision": 0.975
+  },
+  "externalRefs": {
+   "sampled": 40,
+   "right": 40,
+   "precision": 1.0
+  },
+  "internalRefs": {
+   "sampled": 40,
+   "right": 40,
+   "precision": 1.0
+  }
+ },
+ "overall": {
+  "sampled": 120,
+  "right": 119,
+  "precision": 0.992
+ }
+}

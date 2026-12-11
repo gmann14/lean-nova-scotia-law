@@ -1,0 +1,12 @@
+# Fetched statute pages and anything derived from their text stay local.
+# The Legislature's pages are for non-commercial use; this repo publishes
+# structure only (see LICENSE).
+src-data/
+
+# Lean build output
+.lake/
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
