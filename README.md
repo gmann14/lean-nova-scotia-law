@@ -124,8 +124,9 @@ The sample and the readings were done by an AI agent, not a lawyer.
   by title, so a citation to one resolves, but their contents are not
   parsed.
 - **Point in time.** The pages are consolidations as of the fetch date.
-- **Lean was run on one machine.** The CI workflow repeats the check
-  once the repository is pushed.
+- **CI checks the committed shards.** The GitHub workflow reruns the
+  Python tests and the Lean check on every push. The source cache is
+  not in the repository, so it cannot regenerate the shards.
 
 ## Reproduce
 
