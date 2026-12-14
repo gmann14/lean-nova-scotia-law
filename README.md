@@ -36,7 +36,7 @@ site's `robots.txt`. Regulations are not included.
 
 ## Results
 
-Every number is in `results/counts.json`.
+Every number is in `results/counts.json`. `results/status.json` gives the build state in the form the other province repositories use.
 
 | | Count |
 |---|---|

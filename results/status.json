@@ -1,0 +1,18 @@
+{
+  "jurisdiction": "nova-scotia",
+  "repo": "lean-nova-scotia-law",
+  "claim_issue": {
+    "repo": "richardsondx/lean-canadian-law",
+    "number": 245
+  },
+  "scope": "statutes only (pilot); regulations not included",
+  "build_state": "complete",
+  "lean_version": "4.23.0",
+  "lake_version": "5.0.0",
+  "counts_file": "results/counts.json",
+  "shards": 16,
+  "build_result": "16 PASS, 0 FAIL",
+  "verifier_verdict": "NOT RUN",
+  "judge_verdict": "NOT RUN",
+  "updated_at": "2026-12-14T00:25:59Z"
+}

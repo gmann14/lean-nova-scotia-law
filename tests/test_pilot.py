@@ -689,3 +689,15 @@ def test_recall_tally_sorts_citations_the_extractor_left_out():
     assert counts == {"extracted": 2, "another enactment": 1}
     assert unexplained == []
     assert recall.tally(nsparse.parse_statute(""))[0] == {}
+
+
+def test_status_file_agrees_with_the_counts():
+    results = Path(__file__).resolve().parent.parent / "results"
+    status = json.loads((results / "status.json").read_text(encoding="utf-8"))
+    counts = json.loads((results / status["counts_file"].split("/", 1)[1]).read_text(encoding="utf-8"))
+    assert status["repo"] == "lean-nova-scotia-law"
+    assert status["shards"] == counts["shards"]
+    assert status["build_result"] == f"{counts['shards']} PASS, 0 FAIL"
+    assert status["lean_version"] in (Path(__file__).resolve().parent.parent / "lean-toolchain").read_text(encoding="utf-8")
+    for key in ("jurisdiction", "claim_issue", "build_state", "verifier_verdict", "judge_verdict", "updated_at"):
+        assert status.get(key), key
